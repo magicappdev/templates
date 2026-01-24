@@ -59,7 +59,7 @@
     "react-native-url-polyfill": "^3.0.0",
     "react-native-web": "^0.21.2",
     "text-encoding": "^0.7.0",
-    "web-streams-polyfill": "^3.3.0",
+    "web-streams-polyfill": "^4.2.0",
     "whatwg-fetch": "^3.6.20"
   },
   "devDependencies": {
