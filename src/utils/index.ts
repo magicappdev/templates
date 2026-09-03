@@ -65,7 +65,9 @@ export function evaluateCondition(
 
   // Equality check
   if (trimmed.includes("===")) {
-    const [left, right] = trimmed.split("===").map(s => s.trim());
+    const parts = trimmed.split("===").map(s => s.trim());
+    const left = parts[0] ?? "";
+    const right = parts[1] ?? "";
     const leftValue = variables[left] ?? left;
     let rightValue: unknown = right;
 
@@ -84,7 +86,9 @@ export function evaluateCondition(
 
   // Inequality check
   if (trimmed.includes("!==")) {
-    const [left, right] = trimmed.split("!==").map(s => s.trim());
+    const parts = trimmed.split("!==").map(s => s.trim());
+    const left = parts[0] ?? "";
+    const right = parts[1] ?? "";
     const leftValue = variables[left] ?? left;
     let rightValue: unknown = right;
 
