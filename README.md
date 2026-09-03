@@ -13,12 +13,12 @@ This package provides:
 
 ## Templates
 
-| Template | Category | Framework | Slug |
-|----------|----------|-----------|------|
-| Blank App | app | expo | `blank` |
-| Tabs App | app | expo | `tabs` |
-| Button Component | component | — | `button` |
-| Screen | screen | — | `screen` |
+| Template         | Category  | Framework | Slug     |
+| ---------------- | --------- | --------- | -------- |
+| Blank App        | app       | expo      | `blank`  |
+| Tabs App         | app       | expo      | `tabs`   |
+| Button Component | component | —         | `button` |
+| Screen           | screen    | —         | `screen` |
 
 ## Usage
 

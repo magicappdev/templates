@@ -54,12 +54,7 @@ export interface TemplateMetadata {
 
 /** Project frameworks */
 export type ProjectFramework =
-  | "expo"
-  | "react-native"
-  | "next"
-  | "remix"
-  | "hono"
-  | "cloudflare";
+  "expo" | "react-native" | "next" | "remix" | "hono" | "cloudflare";
 
 /** Complete template definition */
 export interface Template extends TemplateMetadata {

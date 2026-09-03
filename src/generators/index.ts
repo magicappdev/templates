@@ -2,8 +2,18 @@
  * Template generators
  */
 
-import { compileFilePath, compileTemplate, evaluateCondition, validateVariables } from "../utils/index.js";
-import type { GenerateOptions, GenerateResult, Template, TemplateFile } from "../types.js";
+import {
+  compileFilePath,
+  compileTemplate,
+  evaluateCondition,
+  validateVariables,
+} from "../utils/index.js";
+import type {
+  GenerateOptions,
+  GenerateResult,
+  Template,
+  TemplateFile,
+} from "../types.js";
 import * as path from "node:path";
 import * as fs from "node:fs";
 
@@ -57,7 +67,10 @@ async function processTemplateFile(
 ): Promise<ProcessFileResult> {
   // Check condition
   if (templateFile.condition) {
-    const shouldInclude = evaluateCondition(templateFile.condition, options.variables);
+    const shouldInclude = evaluateCondition(
+      templateFile.condition,
+      options.variables,
+    );
     if (!shouldInclude) {
       return { path: templateFile.path, generated: false, skipped: false };
     }

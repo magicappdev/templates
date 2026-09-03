@@ -2,7 +2,13 @@
  * Template utilities
  */
 
-import { slugify, toCamelCase, toKebabCase, toPascalCase, toSnakeCase } from "./string.js";
+import {
+  slugify,
+  toCamelCase,
+  toKebabCase,
+  toPascalCase,
+  toSnakeCase,
+} from "./string.js";
 import Handlebars from "handlebars";
 
 // Register Handlebars helpers

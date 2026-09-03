@@ -2,7 +2,12 @@
  * Template registry for managing and accessing templates
  */
 
-import type { ProjectFramework, Template, TemplateCategory, TemplateMetadata } from "../types.js";
+import type {
+  ProjectFramework,
+  Template,
+  TemplateCategory,
+  TemplateMetadata,
+} from "../types.js";
 
 /** Template registry */
 class TemplateRegistry {
