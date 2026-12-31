@@ -38,16 +38,16 @@
     "check": "bun run lint:fix && bun run typecheck && bun run test"
   },
   "dependencies": {
-    "handlebars": "^4.7.8",
-    "tslib": "^2.3.0"
+    "handlebars": "^4.7.10",
+    "tslib": "^2.9.1"
   },
   "devDependencies": {
     "@types/node": "^25.0.10",
     "@types/minimatch": "^5.1.2",
-    "eslint": "^10.9.1",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.69.0",
+    "typescript-eslint": "^8.79.0",
     "vitest": "4.1.11"
   },
   "license": "MIT"
